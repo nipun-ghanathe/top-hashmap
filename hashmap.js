@@ -1,3 +1,5 @@
+import { LinkedList } from '../linked-lists/linkedList.js'
+
 class HashMap {
   /**
    * @param {number} [capacity=16]
