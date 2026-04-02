@@ -8,6 +8,33 @@ class HashMap {
   constructor(capacity = 16, loadFactor = 0.75) {
     this.capacity = capacity
     this.loadFactor = loadFactor
+    this.buckets = Array.from({ length: this.capacity }, () => new LinkedList())
+  }
+
+  /**
+   * @param {string} key
+   * @param {any} value
+   */
+  set(key, value) {
+    const hashCode = hash(key)
+    const idx = hashCode % this.capacity
+
+    this.buckets[idx].append(value)
+  }
+
+  /**
+   * @param {string} key
+   */
+  get(key) {
+    const hashCode = hash(key)
+    const idx = hashCode % this.capacity
+
+    const list = this.buckets[idx]
+    const listIndex = list.findIndex(key)
+
+    if (listIndex === -1) return null
+
+    return list.at(listIndex)
   }
 }
 
