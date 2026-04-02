@@ -1,10 +1,18 @@
 class HashMap {
+  /**
+   * @param {number} [capacity=16]
+   * @param {number} [loadFactor=0.75]
+   */
   constructor(capacity = 16, loadFactor = 0.75) {
     this.capacity = capacity
     this.loadFactor = loadFactor
   }
 }
 
+/**
+ * @param {string} key
+ * @returns {number}
+ */
 function hash(key) {
   let hashCode = 0
 
