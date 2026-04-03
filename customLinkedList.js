@@ -84,6 +84,7 @@ class LinkedList extends Node {
   }
 
   findIndex(predicate) {
+    if (this.value === null) return -1
     let i = 0
     let cur = this
     while (cur !== null) {

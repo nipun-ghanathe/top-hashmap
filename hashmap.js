@@ -1,4 +1,4 @@
-import { LinkedList } from 'customLinkedList.js'
+import { LinkedList } from './customLinkedList.js'
 
 class HashMap {
   /**
@@ -175,3 +175,5 @@ function hash(key) {
 
   return hashCode
 }
+
+export { HashMap }
